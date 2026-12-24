@@ -69,10 +69,6 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .contact a { color: var(--soft); }
 .contact a:hover { color: var(--blue); }
 
-.sig { margin-top: auto; padding-top: 40px; color: #9bb1cd; text-align: center; }
-.sky-sig { width: 120px; height: 120px; display: block; margin: 0 auto; }
-.sky-sig .pole { fill: var(--pink); }
-.sig span { font-size: 0.72rem; color: var(--muted); }
 
 /* ---------- Content ---------- */
 .content { padding: 0 52px; min-width: 0; }
@@ -193,7 +189,6 @@ footer { color: var(--muted); font-size: 0.82rem; padding: 20px 0 28px; border-t
   .photo { grid-row: span 2; }
   .name { margin-top: 0; }
   .contact { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 4px 18px; }
-  .sig { display: none; }
   .content { padding: 0 22px; }
   nav { gap: 22px; overflow-x: auto; }
   .timeline li { flex-direction: column; gap: 0; }
