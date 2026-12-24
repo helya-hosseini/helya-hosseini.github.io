@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Myla">
-<title>Myla</title><rect width="120" height="120" rx="10" fill="#2f3d47"/>
-<defs><radialGradient id="g"><stop offset="0" stop-color="#f2d9a0" stop-opacity=".6"/><stop offset="1" stop-color="#f2d9a0" stop-opacity="0"/></radialGradient></defs>
+<title>Myla</title><rect width="120" height="120" rx="10" fill="#3a4a6b"/>
+<defs><radialGradient id="g"><stop offset="0" stop-color="#f6bfd0" stop-opacity=".6"/><stop offset="1" stop-color="#f6bfd0" stop-opacity="0"/></radialGradient></defs>
 <circle cx="96.1" cy="67.9" r="0.70" fill="#dfe6ea" opacity="0.37"/>
 <circle cx="104.0" cy="35.7" r="0.78" fill="#dfe6ea" opacity="0.47"/>
 <circle cx="111.9" cy="78.7" r="0.58" fill="#dfe6ea" opacity="0.35"/>
@@ -32,6 +32,6 @@
 <circle cx="27.9" cy="11.9" r="0.36" fill="#dfe6ea" opacity="0.42"/>
 <circle cx="39.6" cy="109.6" r="0.56" fill="#dfe6ea" opacity="0.50"/>
 <circle cx="60" cy="60" r="26" fill="url(#g)"/>
-<path d="M60 44 L62 58 L76 60 L62 62 L60 76 L58 62 L44 60 L58 58 Z" fill="#f2d9a0"/>
-<circle cx="60" cy="60" r="3.2" fill="#fff6e0"/>
+<path d="M60 44 L62 58 L76 60 L62 62 L60 76 L58 62 L44 60 L58 58 Z" fill="#f6bfd0"/>
+<circle cx="60" cy="60" r="3.2" fill="#fff0f4"/>
 </svg>

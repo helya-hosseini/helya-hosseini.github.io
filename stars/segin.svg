@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Segin in Cassiopeia">
-<title>Segin in Cassiopeia</title><rect width="120" height="120" rx="10" fill="#2f3d47"/>
-<defs><radialGradient id="g"><stop offset="0" stop-color="#f2d9a0" stop-opacity=".55"/><stop offset="1" stop-color="#f2d9a0" stop-opacity="0"/></radialGradient></defs>
+<title>Segin in Cassiopeia</title><rect width="120" height="120" rx="10" fill="#3a4a6b"/>
+<defs><radialGradient id="g"><stop offset="0" stop-color="#f6bfd0" stop-opacity=".55"/><stop offset="1" stop-color="#f6bfd0" stop-opacity="0"/></radialGradient></defs>
 <circle cx="78.8" cy="63.0" r="0.61" fill="#dfe6ea" opacity="0.26"/>
 <circle cx="46.3" cy="42.3" r="0.35" fill="#dfe6ea" opacity="0.44"/>
 <circle cx="24.9" cy="75.9" r="0.37" fill="#dfe6ea" opacity="0.44"/>
@@ -23,14 +23,14 @@
 <circle cx="75.5" cy="42.3" r="0.51" fill="#dfe6ea" opacity="0.24"/>
 <circle cx="38.3" cy="36.0" r="0.30" fill="#dfe6ea" opacity="0.34"/>
 <circle cx="82.9" cy="21.7" r="0.66" fill="#dfe6ea" opacity="0.34"/>
-<line x1="102.0" y1="66.1" x2="76.9" y2="82.7" stroke="rgba(214,224,230,0.28)" stroke-width="0.8"/>
-<line x1="76.9" y1="82.7" x2="64.1" y2="56.1" stroke="rgba(214,224,230,0.28)" stroke-width="0.8"/>
-<line x1="64.1" y1="56.1" x2="40.9" y2="59.1" stroke="rgba(214,224,230,0.28)" stroke-width="0.8"/>
-<line x1="40.9" y1="59.1" x2="18.0" y2="37.3" stroke="rgba(214,224,230,0.28)" stroke-width="0.8"/>
-<circle cx="102.0" cy="66.1" r="2.0" fill="#dfe6ea"/>
-<circle cx="76.9" cy="82.7" r="2.2" fill="#dfe6ea"/>
-<circle cx="64.1" cy="56.1" r="2.1" fill="#dfe6ea"/>
-<circle cx="40.9" cy="59.1" r="1.9" fill="#dfe6ea"/>
+<line x1="102.0" y1="66.1" x2="76.9" y2="82.7" stroke="rgba(220,228,245,0.30)" stroke-width="0.8"/>
+<line x1="76.9" y1="82.7" x2="64.1" y2="56.1" stroke="rgba(220,228,245,0.30)" stroke-width="0.8"/>
+<line x1="64.1" y1="56.1" x2="40.9" y2="59.1" stroke="rgba(220,228,245,0.30)" stroke-width="0.8"/>
+<line x1="40.9" y1="59.1" x2="18.0" y2="37.3" stroke="rgba(220,228,245,0.30)" stroke-width="0.8"/>
+<circle cx="102.0" cy="66.1" r="2.0" fill="#e6ecf7"/>
+<circle cx="76.9" cy="82.7" r="2.2" fill="#e6ecf7"/>
+<circle cx="64.1" cy="56.1" r="2.1" fill="#e6ecf7"/>
+<circle cx="40.9" cy="59.1" r="1.9" fill="#e6ecf7"/>
 <circle cx="18.0" cy="37.3" r="8.1" fill="url(#g)"/>
-<circle cx="18.0" cy="37.3" r="2.1" fill="#f2d9a0"/>
+<circle cx="18.0" cy="37.3" r="2.1" fill="#f6bfd0"/>
 </svg>

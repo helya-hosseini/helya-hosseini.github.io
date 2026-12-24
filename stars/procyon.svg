@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Procyon in Canis Minor">
-<title>Procyon in Canis Minor</title><rect width="120" height="120" rx="10" fill="#2f3d47"/>
-<defs><radialGradient id="g"><stop offset="0" stop-color="#f2d9a0" stop-opacity=".55"/><stop offset="1" stop-color="#f2d9a0" stop-opacity="0"/></radialGradient></defs>
+<title>Procyon in Canis Minor</title><rect width="120" height="120" rx="10" fill="#3a4a6b"/>
+<defs><radialGradient id="g"><stop offset="0" stop-color="#f6bfd0" stop-opacity=".55"/><stop offset="1" stop-color="#f6bfd0" stop-opacity="0"/></radialGradient></defs>
 <circle cx="81.0" cy="32.9" r="0.60" fill="#dfe6ea" opacity="0.36"/>
 <circle cx="50.5" cy="76.9" r="0.52" fill="#dfe6ea" opacity="0.23"/>
 <circle cx="20.5" cy="19.2" r="0.41" fill="#dfe6ea" opacity="0.45"/>
@@ -23,13 +23,13 @@
 <circle cx="48.7" cy="110.1" r="0.59" fill="#dfe6ea" opacity="0.25"/>
 <circle cx="77.9" cy="24.0" r="0.49" fill="#dfe6ea" opacity="0.44"/>
 <circle cx="110.5" cy="17.2" r="0.58" fill="#dfe6ea" opacity="0.24"/>
-<line x1="18.0" y1="29.5" x2="27.9" y2="19.6" stroke="rgba(214,224,230,0.28)" stroke-width="0.8"/>
-<line x1="18.0" y1="29.5" x2="102.0" y2="22.5" stroke="rgba(214,224,230,0.28)" stroke-width="0.7" stroke-dasharray="2 3"/>
-<line x1="102.0" y1="22.5" x2="61.8" y2="100.4" stroke="rgba(214,224,230,0.28)" stroke-width="0.7" stroke-dasharray="2 3"/>
-<line x1="61.8" y1="100.4" x2="18.0" y2="29.5" stroke="rgba(214,224,230,0.28)" stroke-width="0.7" stroke-dasharray="2 3"/>
+<line x1="18.0" y1="29.5" x2="27.9" y2="19.6" stroke="rgba(220,228,245,0.30)" stroke-width="0.8"/>
+<line x1="18.0" y1="29.5" x2="102.0" y2="22.5" stroke="rgba(220,228,245,0.30)" stroke-width="0.7" stroke-dasharray="2 3"/>
+<line x1="102.0" y1="22.5" x2="61.8" y2="100.4" stroke="rgba(220,228,245,0.30)" stroke-width="0.7" stroke-dasharray="2 3"/>
+<line x1="61.8" y1="100.4" x2="18.0" y2="29.5" stroke="rgba(220,228,245,0.30)" stroke-width="0.7" stroke-dasharray="2 3"/>
 <circle cx="18.0" cy="29.5" r="11.7" fill="url(#g)"/>
-<circle cx="18.0" cy="29.5" r="3.0" fill="#f2d9a0"/>
-<circle cx="27.9" cy="19.6" r="1.8" fill="#dfe6ea"/>
-<circle cx="102.0" cy="22.5" r="2.2" fill="#dfe6ea"/>
-<circle cx="61.8" cy="100.4" r="2.8" fill="#dfe6ea"/>
+<circle cx="18.0" cy="29.5" r="3.0" fill="#f6bfd0"/>
+<circle cx="27.9" cy="19.6" r="1.8" fill="#e6ecf7"/>
+<circle cx="102.0" cy="22.5" r="2.2" fill="#e6ecf7"/>
+<circle cx="61.8" cy="100.4" r="2.8" fill="#e6ecf7"/>
 </svg>

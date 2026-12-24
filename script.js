@@ -3,7 +3,7 @@ const tabs = ["about", "research", "interests"];
 
 function show() {
   const id = tabs.includes(location.hash.slice(1)) ? location.hash.slice(1) : "about";
-  document.querySelectorAll("section").forEach(s => s.classList.toggle("active", s.id === id));
+  document.querySelectorAll("section").forEach(s => s.classList.toggle("active", s.id === "tab-" + id));
   document.querySelectorAll("nav a").forEach(a => a.classList.toggle("active", a.dataset.tab === id));
   window.scrollTo(0, 0);
 }
