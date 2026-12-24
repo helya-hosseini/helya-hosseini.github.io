@@ -12,51 +12,67 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="top">
-    <div class="wrap">
-      <header>
-        <h1 class="name">Helya Hosseini</h1>
-        <p class="role">CS PhD student at the University of Maryland</p>
-        <nav>
-          <a href="#about" data-tab="about">About</a>
-          <a href="#research" data-tab="research">Research &amp; Papers</a>
-          <a href="#interests" data-tab="interests">Outside the lab</a>
-        </nav>
-      </header>
-    </div>
-  </div>
+  <div class="sheet">
+    <aside class="side">
+      <img class="photo" src="photo.jpg" alt="Helya Hosseini">
+      <h1 class="name">Helya Hosseini</h1>
+      <p class="role">PhD Student, Computer Science<br>University of Maryland</p>
 
-  <div class="wrap">
-    <main>
+      <ul class="contact">
+        <li><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 L12 13 L20.5 6.5"/></svg><a href="mailto:helia@umd.edu">helia@umd.edu</a></li>
+        <li><svg viewBox="0 0 24 24"><path d="M6 3 H14 L19 8 V21 H6 Z"/><path d="M14 3 V8 H19"/><path d="M9 13 H16 M9 17 H14"/></svg><a href="cv.pdf" target="_blank">CV</a></li>
+        <li><svg viewBox="0 0 24 24"><path d="M2 9 L12 4 L22 9 L12 14 Z"/><path d="M6 11 V16 C6 18 18 18 18 16 V11"/></svg><a href="https://scholar.google.com/citations?user=nxC0nSkAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+        <li><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7 V5 H15 V7"/><path d="M3 12 H21"/></svg><a href="https://www.linkedin.com/in/helia-hosseini-9a3998169" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><svg viewBox="0 0 24 24"><path d="M8 7 L3 12 L8 17"/><path d="M16 7 L21 12 L16 17"/><path d="M14 4 L10 20"/></svg><a href="https://github.com/helya-hosseini" target="_blank" rel="noopener">GitHub</a></li>
+        <li><svg viewBox="0 0 24 24"><path d="M3 21 H21"/><path d="M5 21 V10 L12 5 L19 10 V21"/><path d="M10 21 V15 H14 V21"/></svg><a href="https://casl.cs.umd.edu/" target="_blank" rel="noopener">CASL Lab</a></li>
+      </ul>
+
+      <div class="sig">
+            <svg class="sky-sig" viewBox="0 0 120 120" aria-hidden="true">
+            <line x1="18.0" y1="24.4" x2="40.4" y2="30.2" stroke="currentColor" stroke-width="0.9" stroke-opacity=".45"/>
+            <line x1="40.4" y1="30.2" x2="64.6" y2="42.5" stroke="currentColor" stroke-width="0.9" stroke-opacity=".45"/>
+            <line x1="64.6" y1="42.5" x2="79.6" y2="67.6" stroke="currentColor" stroke-width="0.9" stroke-opacity=".45"/>
+            <line x1="79.6" y1="67.6" x2="83.3" y2="95.6" stroke="currentColor" stroke-width="0.9" stroke-opacity=".45"/>
+            <line x1="83.3" y1="95.6" x2="102.0" y2="95.5" stroke="currentColor" stroke-width="0.9" stroke-opacity=".45"/>
+            <line x1="102.0" y1="95.5" x2="95.4" y2="63.7" stroke="currentColor" stroke-width="0.9" stroke-opacity=".45"/>
+            <line x1="95.4" y1="63.7" x2="79.6" y2="67.6" stroke="currentColor" stroke-width="0.9" stroke-opacity=".45"/>
+            <circle class="pole" cx="18.0" cy="24.4" r="2.5" fill="currentColor"/>
+            <circle cx="40.4" cy="30.2" r="1.2" fill="currentColor"/>
+            <circle cx="64.6" cy="42.5" r="1.3" fill="currentColor"/>
+            <circle cx="79.6" cy="67.6" r="1.4" fill="currentColor"/>
+            <circle cx="95.4" cy="63.7" r="1.2" fill="currentColor"/>
+            <circle cx="83.3" cy="95.6" r="2.0" fill="currentColor"/>
+            <circle cx="102.0" cy="95.5" r="1.6" fill="currentColor"/>
+            </svg>
+        <span>Polaris, in the Little Dipper</span>
+      </div>
+    </aside>
+
+    <div class="content">
+      <nav>
+        <a href="#about" data-tab="about">About</a>
+        <a href="#research" data-tab="research">Research &amp; Papers</a>
+        <a href="#interests" data-tab="interests">Beyond Research</a>
+      </nav>
+
+      <main>
       <!-- ================= ABOUT ================= -->
       <section id="tab-about">
-        <div class="intro">
-          <img class="photo" src="photo.jpg" alt="Helya Hosseini">
-          <div>
-            <p>
-              <strong>Hi, I'm Helya!</strong> I'm a PhD student in Computer Science at UMD, working with
-              <a href="https://www.cs.umd.edu/~bahar/" target="_blank" rel="noopener">Dr. Bahar Asgari</a>
-              in <a href="https://casl.cs.umd.edu/" target="_blank" rel="noopener">CASL</a>, the Computer Architecture and Systems Lab.
-            </p>
-            <p>
-              I build hardware and systems that make sparse and AI workloads faster and more energy efficient.
-              Lately that means processing-in-memory, accelerators that several workloads can share,
-              and serving large language models on limited hardware. I'm also exploring whether LLM agents
-              can make good systems decisions on their own.
-            </p>
-            <p>
-              I did my undergrad in Electrical Engineering at the University of Tehran.
-            </p>
-            <div class="links">
-              <a href="mailto:helia@umd.edu">Email</a>
-              <a href="cv.pdf" target="_blank">CV</a>
-              <a href="https://scholar.google.com/citations?user=nxC0nSkAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
-              <a href="https://www.linkedin.com/in/helia-hosseini-9a3998169" target="_blank" rel="noopener">LinkedIn</a>
-              <a href="https://github.com/helya-hosseini" target="_blank" rel="noopener">GitHub</a>
-              <a href="https://casl.cs.umd.edu/" target="_blank" rel="noopener">CASL</a>
-            </div>
-          </div>
-        </div>
+        <p class="hello">Hi, I'm Helya!</p>
+        <p>
+          I'm a PhD student in Computer Science at the University of Maryland, working with
+          <a href="https://www.cs.umd.edu/~bahar/" target="_blank" rel="noopener">Dr. Bahar Asgari</a>
+          in <a href="https://casl.cs.umd.edu/" target="_blank" rel="noopener">CASL</a>, the Computer Architecture and Systems Lab.
+        </p>
+        <p>
+          I build hardware and systems that make sparse and AI workloads faster and more energy efficient.
+          Lately that means processing-in-memory, accelerators that several workloads can share,
+          and serving large language models on limited hardware. I'm also exploring whether LLM agents
+          can make good systems decisions on their own.
+        </p>
+        <p>
+          I did my undergrad in Electrical Engineering at the University of Tehran.
+        </p>
 
         <h2>What I work on</h2>
         <div class="chips">
@@ -67,7 +83,7 @@
           <span class="chip">LLM Agents for Systems</span>
         </div>
 
-        <h2 class="blue">News</h2>
+        <h2>News</h2>
         <ul class="news">
           <li><span class="date">2026</span><span>Joined the ISCA 2027 and ICS 2027 program committees.</span></li>
           <li><span class="date">2026</span><span>Diphda accepted at IISWC 2026.</span></li>
@@ -82,7 +98,7 @@
           <li><div class="what">B.Sc. in Electrical Engineering (Digital Systems)<span>University of Tehran</span></div><div class="when">2018 – 2023</div></li>
         </ul>
 
-        <h2 class="blue">Research experience</h2>
+        <h2>Research experience</h2>
         <ul class="timeline">
           <li><div class="what">Graduate Research Assistant, <a href="https://casl.cs.umd.edu/" target="_blank" rel="noopener">CASL</a><span>University of Maryland, with Dr. Bahar Asgari</span></div><div class="when">2023 – present</div></li>
           <li><div class="what">Research Assistant, Computer-Aided Design Lab<span>University of Tehran, with Dr. Zainalabedin Navabi</span></div><div class="when">2020 – 2023</div></li>
@@ -97,7 +113,7 @@
           <li><div class="what">Student Organizer, <a href="https://spice.cs.umd.edu/" target="_blank" rel="noopener">SPICE Workshop</a><span>Co-located with MICRO 2025 and MICRO 2026</span></div><div class="when">2025, 2026</div></li>
         </ul>
 
-        <h2 class="blue">Teaching</h2>
+        <h2>Teaching</h2>
         <ul class="timeline">
           <li><div class="what">Teaching Assistant, University of Maryland<span>Intro to Computer Systems, Computer Architecture, Domain-Specific Architectures</span></div><div class="when">2023 – 2025</div></li>
           <li><div class="what">Teaching Assistant, University of Tehran<span>Digital Logic Design, Engineering Mathematics, FPGA</span></div><div class="when">2021 – 2022</div></li>
@@ -172,7 +188,7 @@
         </div>
 
         <div class="topic">
-          <h2 class="blue">Accelerators that share and reconfigure</h2>
+          <h2>Accelerators that share and reconfigure</h2>
           <p class="topic-desc">Keeping accelerators busy on irregular sparse inputs by letting idle units pick up other work.</p>
 
           <article class="paper" data-type="published">
@@ -252,7 +268,7 @@
         </div>
 
         <div class="topic">
-          <h2 class="blue">Energy-aware serving and LLM agents</h2>
+          <h2>Energy-aware serving and LLM agents</h2>
           <p class="topic-desc">Serving several MoE models on a mix of GPUs with as little energy as possible, and seeing if LLM agents can make the call.</p>
 
           <article class="paper" data-type="review">
@@ -314,15 +330,16 @@
           </div>
         </div>
 
-        <h2 class="blue" style="margin-top:44px">Community</h2>
+        <h2 style="margin-top:44px">Community</h2>
         <ul class="timeline">
           <li><div class="what">Vice President, Iranian Graduate Student Foundation<span>University of Maryland</span></div><div class="when">2024 – 2025</div></li>
           <li><div class="what">Student Organizer, <a href="https://spice.cs.umd.edu/" target="_blank" rel="noopener">SPICE Workshop</a></div><div class="when">2025, 2026</div></li>
         </ul>
       </section>
-    </main>
+      </main>
 
-    <footer>© 2026 Helya Hosseini</footer>
+      <footer>© 2026 Helya Hosseini</footer>
+    </div>
   </div>
 
   <script src="script.js"></script>
